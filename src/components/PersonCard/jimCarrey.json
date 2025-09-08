@@ -1,0 +1,70 @@
+{
+  "page": 1,
+  "results": [
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 206,
+      "known_for_department": "Acting",
+      "name": "Jim Carrey",
+      "original_name": "Jim Carrey",
+      "popularity": 56.379,
+      "profile_path": "/gtNAZTRUsVvOM4EUZNV1QmOFsmu.jpg",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/aCHn2TXYJfzPXQKA6r9mKPbMlUB.jpg",
+          "id": 37165,
+          "title": "The Truman Show",
+          "original_language": "en",
+          "original_title": "The Truman Show",
+          "overview": "Truman Burbank is the star of The Truman Show, a 24-hour-a-day reality TV show that broadcasts every aspect of his life without his knowledge. His entire life has been an unending soap opera for consumption by the rest of the world. And everyone he knows, including his wife and his best friend, is really an actor, paid to be part of his life.",
+          "poster_path": "/vuza0WqY239yBXOadKlGwJsZJFE.jpg",
+          "media_type": "movie",
+          "genre_ids": [35, 18],
+          "popularity": 56.46,
+          "release_date": "1998-06-04",
+          "video": false,
+          "vote_average": 8.138,
+          "vote_count": 17262
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/jz9Kep0xWjiA6QDHSsd43ASxNfj.jpg",
+          "id": 38,
+          "title": "Eternal Sunshine of the Spotless Mind",
+          "original_language": "en",
+          "original_title": "Eternal Sunshine of the Spotless Mind",
+          "overview": "Joel Barish, heartbroken that his girlfriend underwent a procedure to erase him from her memory, decides to do the same. However, as he watches his memories of her fade away, he realises that he still loves her, and may be too late to correct his mistake.",
+          "poster_path": "/5MwkWH9tYHv3mV9OdYTMR5qreIz.jpg",
+          "media_type": "movie",
+          "genre_ids": [878, 18, 10749],
+          "popularity": 54.468,
+          "release_date": "2004-03-19",
+          "video": false,
+          "vote_average": 8.103,
+          "vote_count": 14035
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/8bQbejOvAKe78RXxpkfM04n0K18.jpg",
+          "id": 310,
+          "title": "Bruce Almighty",
+          "original_language": "en",
+          "original_title": "Bruce Almighty",
+          "overview": "Bruce Nolan toils as a 'human interest' television reporter in Buffalo, N.Y., but despite his high ratings and the love of his beautiful girlfriend, Bruce remains unfulfilled. At the end of the worst day in his life, he angrily ridicules God—and the Almighty responds, endowing Bruce with all of His divine powers.",
+          "poster_path": "/f0QqG14SZYYZcV4VWykVc5w13dz.jpg",
+          "media_type": "movie",
+          "genre_ids": [14, 35],
+          "popularity": 37.785,
+          "release_date": "2003-05-23",
+          "video": false,
+          "vote_average": 6.71,
+          "vote_count": 10199
+        }
+      ]
+    }
+  ],
+  "total_pages": 1,
+  "total_results": 1
+}
